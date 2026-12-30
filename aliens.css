@@ -1,3 +1,5 @@
+
+
 body {
     margin: 0px;
     background-color: green;
@@ -25,7 +27,8 @@ body {
     opacity: 0.6;
     border-radius: 20px;
     background-color: black ;
-    transform: translate(100px , -20px);
+    transform: translate(100px , -70px);
+    
 }
 .box3 {
     width:  300px;
@@ -33,7 +36,7 @@ body {
     opacity: 0.6;
     border-radius: 20px;
     background-color: black ;
-    transform: translate(100px , -160px);
+    transform: translate(100px , -260px);
 }
 .box4 {
     width:  300px;
@@ -82,16 +85,19 @@ body {
     height: 200px;
     background-color: black;
     opacity: 0.6;
-    transform: translate(500px , -250px);
+    transform: translate(500px , -450px);
     border-radius: 20px;
+    color: white;
 }
 .box-about3 {
      width: 900px;
     height: 200px;
     background-color: black;
     opacity: 0.6;
-    transform: translate(500px , -390px);
+    transform: translate(500px , -640px);
     border-radius: 20px;
+    color: white;
+    text-align: center;
 }
 .box-about4 {
     width: 900px;
@@ -100,6 +106,7 @@ body {
     opacity: 0.6;
     transform: translate(500px , -540px);
     border-radius: 20px;
+    color: white;
 }
 .box-about5 {
        width: 900px;
@@ -108,6 +115,7 @@ body {
     opacity: 0.6;
     transform: translate(500px , -670px);
     border-radius: 20px;
+    color: white;
 }
 .box1-species            {
     transform: translate(600px , -180px);
@@ -132,4 +140,72 @@ body {
 }
 .buzzshock-img {
     transform: translate(70px);
+}
+.box2-species {
+    transform: translate(600px , -360px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box3-species {
+    transform: translate(600px , -550px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box3-homeplanet {
+     transform: translate(900px , -600px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box3-powers {
+         transform: translate(600px , -700px);
+    border-radius: 50px;
+    opacity: 0.7;   
+    width: 550px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box2-homeplanet {
+     transform: translate(900px , -410px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box2-powers {
+     transform: translate(610px , -500px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 520px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box-about2-info {
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+.box-about2 {
+    text-align: center;
 }
