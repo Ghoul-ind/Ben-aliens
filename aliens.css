@@ -1,0 +1,135 @@
+body {
+    margin: 0px;
+    background-color: green;
+    font-family: 'Instrument sans', Courier, monospace;
+}
+.title {
+    display: flex;
+    justify-content: center;
+}
+.ben10orginal-title {
+    padding-left: 110px;
+}
+
+.box1 {
+    width:  300px;
+    height: 270px;
+    opacity: 0.6;
+    border-radius: 20px;
+    background-color: black ;
+    transform: translate(100px , 100px);
+}
+.box2 {
+    width:  300px;
+    height: 270px;
+    opacity: 0.6;
+    border-radius: 20px;
+    background-color: black ;
+    transform: translate(100px , -20px);
+}
+.box3 {
+    width:  300px;
+    height: 270px;
+    opacity: 0.6;
+    border-radius: 20px;
+    background-color: black ;
+    transform: translate(100px , -160px);
+}
+.box4 {
+    width:  300px;
+    height: 270px;
+    opacity: 0.6;
+    border-radius: 20px;
+    background-color: black ;
+    transform: translate(100px , -295px);
+}
+.box5 {
+    width:  300px;
+    height: 270px;
+    opacity: 0.6;
+    border-radius: 20px;
+    background-color: black ;
+    transform: translate(100px , -430px);
+}
+.arctiguana-img {
+    display: flex;
+    justify-content: center;
+    transform: translate(50px , 10px);
+}
+.box1-powers {
+    transform: translate(610px , -320px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 520px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box-about1 {
+    width: 900px;
+    height: 200px;
+    background-color: black;
+    opacity: 0.6;
+    transform: translate(500px , -280px);
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    
+}
+.box-about2 {
+     width: 900px;
+    height: 200px;
+    background-color: black;
+    opacity: 0.6;
+    transform: translate(500px , -250px);
+    border-radius: 20px;
+}
+.box-about3 {
+     width: 900px;
+    height: 200px;
+    background-color: black;
+    opacity: 0.6;
+    transform: translate(500px , -390px);
+    border-radius: 20px;
+}
+.box-about4 {
+    width: 900px;
+    height: 200px;
+    background-color: black;
+    opacity: 0.6;
+    transform: translate(500px , -540px);
+    border-radius: 20px;
+}
+.box-about5 {
+       width: 900px;
+    height: 200px;
+    background-color: black;
+    opacity: 0.6;
+    transform: translate(500px , -670px);
+    border-radius: 20px;
+}
+.box1-species            {
+    transform: translate(600px , -180px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+    
+}
+.box1-homeplanet {
+     transform: translate(900px , -230px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.buzzshock-img {
+    transform: translate(70px);
+}
