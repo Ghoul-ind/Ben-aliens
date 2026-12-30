@@ -35,3 +35,4 @@ A website to see ben10 aliens learn about them and explore.
 # Update
 - Added homepage.
 - Added new page of aliens
+- Added mor ealiens and improved layout
