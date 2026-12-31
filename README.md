@@ -29,10 +29,11 @@ A website to see ben10 aliens learn about them and explore.
 
 - aliens page
 
-![Uploading Screenshot 2026-12-30 194451.png…]()
+<img width="1892" height="962" alt="Screenshot 2026-12-30 194451" src="https://github.com/user-attachments/assets/586f1cce-f362-43aa-b73f-2720f8b6f8d0" />
 
   
 # Update
 - Added homepage.
 - Added new page of aliens
 - Added mor ealiens and improved layout
+- Added moreee aliensss oh yeah!!
