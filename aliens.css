@@ -10,7 +10,9 @@ body {
     justify-content: center;
 }
 .ben10orginal-title {
-    padding-left: 110px;
+    text-align: center;
+    color: white;
+    text-decoration: underline;
 }
 
 .box1 {
@@ -44,7 +46,7 @@ body {
     opacity: 0.6;
     border-radius: 20px;
     background-color: black ;
-    transform: translate(100px , -295px);
+    transform: translate(100px , -405px);
 }
 .box5 {
     width:  300px;
@@ -52,7 +54,7 @@ body {
     opacity: 0.6;
     border-radius: 20px;
     background-color: black ;
-    transform: translate(100px , -430px);
+    transform: translate(100px , -560px);
 }
 .arctiguana-img {
     display: flex;
@@ -60,7 +62,7 @@ body {
     transform: translate(50px , 10px);
 }
 .box1-powers {
-    transform: translate(610px , -320px);
+    transform: translate(610px , -330px);
     border-radius: 50px;
     opacity: 0.7;
     width: 520px;
@@ -104,18 +106,20 @@ body {
     height: 200px;
     background-color: black;
     opacity: 0.6;
-    transform: translate(500px , -540px);
+    transform: translate(500px , -770px);
     border-radius: 20px;
     color: white;
+    text-align: center;
 }
 .box-about5 {
        width: 900px;
     height: 200px;
     background-color: black;
     opacity: 0.6;
-    transform: translate(500px , -670px);
+    transform: translate(500px , -950px);
     border-radius: 20px;
     color: white;
+    text-align: center;
 }
 .box1-species            {
     transform: translate(600px , -180px);
@@ -208,4 +212,67 @@ body {
 }
 .box-about2 {
     text-align: center;
+}
+.box4-species   {
+     transform: translate(600px , -690px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box4-homeplanet {
+      transform: translate(900px , -745px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box4-powers {
+     transform: translate(610px , -840px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 520px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box5-powers {
+     transform: translate(610px , -1020px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 520px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box5-homeplanet {
+       transform: translate(900px , -915px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.box5-species {
+         transform: translate(600px , -860px);
+    border-radius: 50px;
+    opacity: 0.7;
+    width: 250px;
+    height: 30px;
+    background-color: black;
+    color: white;
+        text-align: center;
+}
+.diamondhead-img {
+    transform: translate(60px)
 }
