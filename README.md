@@ -7,7 +7,7 @@ A website to see ben10 aliens learn about them and explore.
 # instrucation
 - To use the website do this
 - Have a browser like (Firefox , chrome , brave else)
-- Visit the website [https://throbbing-cloud-b969.razzugamers123.workers.dev/aliens]
+- Visit the website [Ben aliens](https://throbbing-cloud-b969.razzugamers123.workers.dev/aliens)
 
 # Ai disclore 
 - No use of ai in this project
