@@ -276,3 +276,81 @@ body {
 .diamondhead-img {
     transform: translate(60px)
 }
+.center-watch {
+    width: 140px;
+  height: 140px;
+  border: 12px solid #333;
+  border-radius: 50%;
+  background: #39ff14;
+  box-shadow: 0 0 25px #39ff14;
+  font-size: 55px;
+  cursor: pointer;
+  transform: translate(-530px , 60px);
+  animation: watch-animation 0.5s ease-in;
+}
+body {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+main img {
+  transition: transform 0.5s ease;
+}
+
+main img:hover {
+  transform: scale(1.15);
+}
+
+main > div[class^="box-about"] {
+  transition: box-shadow 0.4s ease, background-color 0.4s ease;
+  border-radius: 15px;
+}
+
+main > div[class^="box-about"]:hover {
+  background-color: #183c29;
+  box-shadow: 0 0 20px #39ff1466;
+}
+
+[class$="-info"] {
+  line-height: 1.6;
+}
+
+
+.title {
+  animation: slideDown 0.8s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+body {
+  background: radial-gradient(
+    ellipse at center,
+    #39ff1477 0%,
+    #164d20 35%,
+    #0b1814 65%,
+    #060b09 100%
+  );
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  color: white;
+}
+main > div[class^="box-about"] {
+  background: #102719;
+  border: 1px solid #39ff14;
+  box-shadow: 0 0 20px #39ff1455,
+              inset 0 0 15px #39ff1422;
+  border-radius: 15px;
+}
